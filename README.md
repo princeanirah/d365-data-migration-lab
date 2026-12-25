@@ -6,30 +6,29 @@ The migration steps are the real ones. The company, the people, and the numbers 
 
 ## Results
 
-| Table | Source rows | Clean | Rejected | Loaded to Dataverse | Failed |
-|---|---|---|---|---|---|
-| Customers | 45 | 42 | 3 | 42 | 0 |
-| Projects | 34 | 31 | 3 | 31 | 0 |
-| Project tasks | 104 | 102 | 2 | not loaded | |
-| Time entries | 204 | 202 | 2 | not loaded | |
+| Table | What happened to every row |
+|---|---|
+| **Customers** | 45 in: 42 clean, 3 rejected<br>42 loaded to Dataverse, 0 failed |
+| **Projects** | 34 in: 31 clean, 3 rejected<br>31 loaded to Dataverse, 0 failed |
+| **Project tasks** | 104 in: 102 clean, 2 rejected<br>Not loaded |
+| **Time entries** | 204 in: 202 clean, 2 rejected<br>Not loaded |
 
 Every source row is either clean or rejected with a written reason. The load ran on August 3, 2026 in a trial environment that has since expired.
 
 ## How it works
 
-```
-legacy CSVs  ->  SQL Server staging  ->  cleansed tables  ->  Dataverse
-                 (everything as text)    + rejects table      |
-                        |                                     |
-                 profiling + issue log              reconciled in SQL on both sides
-```
+1. **Legacy files.** The old system's data, as CSV files.
+2. **SQL Server staging.** Everything loads as text, then gets profiled and written up in an issue log.
+3. **Cleansed tables.** Good rows go on. Bad rows go to a rejects table with a reason.
+4. **Dataverse.** The clean rows load here.
+5. **Reconciliation.** SQL counts both sides and checks that they agree.
 
-| Folder | What is in it |
-|---|---|
-| `01-source-profiling` | Script that generates the legacy data with 14 planted defects, staging load, profiling queries, issue log |
-| `02-mapping` | Field-by-field map from legacy to Dataverse, with the Finance and Operations data entity noted where one applies |
-| `03-dataverse-load` | Cleansing SQL, exported clean files, load runbook, Web API loader |
-| `04-reconciliation` | Count and link checks for both sides, and the reconciliation workpaper |
+What is in each folder:
+
+- `01-source-profiling`: script that generates the legacy data with 14 planted defects, staging load, profiling queries, issue log
+- `02-mapping`: field-by-field map from legacy to Dataverse, with the Finance and Operations data entity noted where one applies
+- `03-dataverse-load`: cleansing SQL, exported clean files, load runbook, Web API loader
+- `04-reconciliation`: count and link checks for both sides, and the reconciliation workpaper
 
 ## Decisions worth explaining
 

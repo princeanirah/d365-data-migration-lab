@@ -9,23 +9,23 @@
 
 Query: `sql/reconcile_source.sql`, run on SQL Server.
 
-| Table | Source | Clean | Rejected | Result |
-|---|---|---|---|---|
-| Customers | 45 | 42 | 3 | Balanced |
-| Projects | 34 | 31 | 3 | Balanced |
-| Project tasks | 104 | 102 | 2 | Balanced |
-| Time entries | 204 | 202 | 2 | Balanced |
+| Table | Rows |
+|---|---|
+| **Customers** | 45 = 42 clean + 3 rejected<br>Balanced |
+| **Projects** | 34 = 31 clean + 3 rejected<br>Balanced |
+| **Project tasks** | 104 = 102 clean + 2 rejected<br>Balanced |
+| **Time entries** | 204 = 202 clean + 2 rejected<br>Balanced |
 
 ## 2. Did every clean row arrive?
 
 Query: `sql/reconcile_target.sql`, run on the Dataverse SQL endpoint.
 
-| Table | Clean | Loaded | Difference | Result |
-|---|---|---|---|---|
-| Account | 42 | 42 | 0 | Reconciled |
-| msdyn_project | 31 | 31 | 0 | Reconciled |
-| msdyn_projecttask | 102 | 0 | 102 | Not loaded in this run |
-| msdyn_timeentry | 202 | 0 | 202 | Not loaded in this run |
+| Table | Result |
+|---|---|
+| **Account** | 42 clean, 42 loaded, difference 0<br>Reconciled |
+| **Project** | 31 clean, 31 loaded, difference 0<br>Reconciled |
+| **Project task** | 102 clean, 0 loaded, difference 102<br>Not loaded in this run |
+| **Time entry** | 202 clean, 0 loaded, difference 202<br>Not loaded in this run |
 
 ## 3. Are the links right?
 
@@ -33,18 +33,18 @@ Nine projects belong to customers that share a name with another customer. The l
 
 ## 4. Rejected rows
 
-| Table | Key | Reason |
-|---|---|---|
-| Customers | C0006 | Same tax ID as C0041; merged into it |
-| Customers | C0042 | No name |
-| Customers | C0045 | Invalid state code |
-| Projects | P00001 (later start date) | Duplicate project ID |
-| Projects | P00031 | Customer does not exist |
-| Projects | P00032 | Ends before it starts |
-| Project tasks | T000103 | Project does not exist |
-| Project tasks | T000104 | Negative planned hours |
-| Time entries | E000203 | Billable with a zero rate |
-| Time entries | E000204 | Dated in the future |
+| Rejected row | Reason |
+|---|---|
+| **C0006**<br>Customers | Same tax ID as C0041; merged into it |
+| **C0042**<br>Customers | No name |
+| **C0045**<br>Customers | Invalid state code |
+| **P00001 (later start date)**<br>Projects | Duplicate project ID |
+| **P00031**<br>Projects | Customer does not exist |
+| **P00032**<br>Projects | Ends before it starts |
+| **T000103**<br>Project tasks | Project does not exist |
+| **T000104**<br>Project tasks | Negative planned hours |
+| **E000203**<br>Time entries | Billable with a zero rate |
+| **E000204**<br>Time entries | Dated in the future |
 
 **Open risk on P00001.** The two rows are different projects that share an ID, not two copies of one project. The rule kept the one that started first, so any task or time entry logged against P00001 now follows that project. Someone who knows the work would need to say which project each one belongs to before those tables are loaded.
 

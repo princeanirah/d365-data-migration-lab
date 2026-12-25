@@ -6,15 +6,15 @@ Load order matters because children need their parents: **Account, then Project,
 
 Tool: the maker portal importer at make.powerapps.com, under Tables > Account > Import. Run `convert_to_xlsx.py` first if you use "Import data from Excel".
 
-| File column | Account field |
-|---|---|
-| CustomerID | External account ID (`msdyn_externalaccountid`) |
-| CustomerName | Account Name |
-| Email | Email |
-| Phone | Main Phone |
-| AddressLine1, City, State, PostalCode, Country | Address 1 fields |
-| CreditLimit | Credit Limit |
-| TaxID, Status, CreatedDate | Not mapped |
+Which column goes where:
+
+- **CustomerID** goes to External account ID (`msdyn_externalaccountid`)
+- **CustomerName** goes to Account Name
+- **Email** goes to Email
+- **Phone** goes to Main Phone
+- **AddressLine1, City, State, PostalCode, Country** go to the Address 1 fields
+- **CreditLimit** goes to Credit Limit
+- **TaxID, Status, CreatedDate** are not mapped
 
 The legacy CustomerID is the important one. The project load and the reconciliation both depend on it.
 
@@ -41,12 +41,10 @@ Not loaded. The files are ready in `clean_output`. Use the same approach: resolv
 
 ## Load log
 
-| File | Target | Submitted | Loaded | Failed | Method | Date |
-|---|---|---|---|---|---|---|
-| clean_customers.csv | Account | 42 | 42 | 0 | Import from Excel | 2026-08-03 |
-| clean_projects.csv | msdyn_project | 31 | 31 | 0 | Web API, linked by legacy ID | 2026-08-03 |
-| clean_project_tasks.csv | msdyn_projecttask | 0 | | | Not run | |
-| clean_time_entries.csv | msdyn_timeentry | 0 | | | Not run | |
+- **clean_customers.csv** to Account: 42 submitted, 42 loaded, 0 failed. Import from Excel, 2026-08-03.
+- **clean_projects.csv** to msdyn_project: 31 submitted, 31 loaded, 0 failed. Web API, linked by legacy ID, 2026-08-03.
+- **clean_project_tasks.csv** to msdyn_projecttask: 0 submitted. Not run.
+- **clean_time_entries.csv** to msdyn_timeentry: 0 submitted. Not run.
 
 ## If something goes wrong
 

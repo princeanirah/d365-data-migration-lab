@@ -1,0 +1,11 @@
+SourceTable,KeyValue,Reason
+customers,C0006,Merged into C0041 on TaxID (DQ-001)
+customers,C0042,Blank CustomerName (DQ-002)
+customers,C0045,Invalid state code (DQ-006)
+project_tasks,T000103,Orphan ProjectID (DQ-012)
+project_tasks,T000104,Negative PlannedHours (DQ-013)
+projects,P00001,Duplicate ProjectID (DQ-011)
+projects,P00031,Orphan CustomerID - no such customer (DQ-008)
+projects,P00032,EndDate before StartDate (DQ-009)
+time_entries,E000203,Zero BillRate on billable (DQ-015)
+time_entries,E000204,Future EntryDate (DQ-015)

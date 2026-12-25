@@ -1,0 +1,43 @@
+CustomerID,CustomerName,TaxID,Email,Phone,AddressLine1,City,State,PostalCode,Country,CreditLimit,Status,CreatedDate
+C0001,Vertex Construction,45-5108603,ap@vertex.example,(428) 342-2679,100 Main St,Dallas,NC,14165,US,500000.0000,Active,2023-09-25
+C0002,Summit Logistics,37-4903402,ap@summit.example,(717) 816-1434,100 Main St,Houston,NC,38893,US,500000.0000,Active,2023-09-15
+C0003,Oakwood Manufacturing,10-3678638,ap@oakwood.example,(914) 632-6574,100 Main St,Austin,IL,23396,US,50000.0000,Active,2022-10-10
+C0004,Harbor Partners,22-7022674,ap@harbor.example,(552) 818-5333,100 Main St,Columbus,TX,59615,US,500000.0000,Active,2020-05-26
+C0005,Harbor Industries,47-7067228,ap@harbor.example,(791) 396-2139,100 Main St,Houston,TX,40512,US,100000.0000,Active,2019-11-23
+C0007,Harbor Engineering,78-5107245,ap@harbor.example,(367) 673-7216,100 Main St,Charlotte,IL,17331,US,50000.0000,Active,2022-08-21
+C0008,Pinnacle Construction,50-7730428,ap@pinnacle.example,(474) 267-4456,100 Main St,Seattle,AZ,61856,US,50000.0000,Active,2024-08-06
+C0009,Oakwood Engineering,43-3342608,ap@oakwood.example,(452) 962-9830,100 Main St,Chicago,IL,57447,US,250000.0000,Active,2023-06-24
+C0010,Pinnacle Engineering,75-9279821,ap@pinnacle.example,(293) 973-1771,100 Main St,Austin,CA,88172,US,50000.0000,Active,2023-09-26
+C0011,Harbor Partners,58-8852574,ap@harbor.example,(741) 457-1188,100 Main St,Charlotte,CA,24621,US,100000.0000,Active,2022-10-25
+C0012,Cobalt Partners,30-8612220,ap@cobalt.example,(203) 939-5315,100 Main St,Austin,NC,91959,US,500000.0000,Active,2020-03-11
+C0013,Cobalt Industries,87-4337174,ap@cobalt.example,(356) 582-3646,100 Main St,Charlotte,NC,74042,US,25000.0000,Active,2022-08-20
+C0014,Summit Logistics,56-6159230,ap@summit.example,(445) 259-4946,100 Main St,Dallas,AZ,19071,US,25000.0000,Active,2024-06-13
+C0015,Ironwood Engineering,94-8973915,ap@ironwood.example,(762) 369-5342,100 Main St,Chicago,NC,80686,US,250000.0000,Active,2021-05-17
+C0016,Northwind Manufacturing,61-7264956,ap@northwind.example,(648) 729-8397,100 Main St,Houston,CA,54313,US,50000.0000,Active,2019-09-20
+C0017,Summit Industries,39-4694634,ap@summit.example,(207) 272-1964,100 Main St,Dallas,FL,19287,US,25000.0000,Active,2022-09-15
+C0018,Pinnacle Manufacturing,95-9143903,ap@pinnacle.example,(419) 752-3167,100 Main St,Chicago,AZ,71993,US,250000.0000,Active,2021-09-22
+C0019,Everest Holdings,22-2626229,ap@everest.example,(874) 641-6804,100 Main St,Atlanta,GA,98259,US,250000.0000,Active,2019-08-10
+C0020,Vertex Construction,61-6692553,ap@vertex.example,(311) 454-4139,100 Main St,Charlotte,FL,65296,US,250000.0000,Active,2020-07-28
+C0021,Blue Ridge Manufacturing,69-5191056,ap@blue.example,(277) 653-2604,100 Main St,Charlotte,TX,40982,US,25000.0000,Active,2020-01-18
+C0022,Blue Ridge Partners,72-9075854,ap@blue.example,(418) 610-1960,100 Main St,Atlanta,NY,44760,US,25000.0000,Active,2023-05-19
+C0023,Oakwood Manufacturing,64-9164991,ap@oakwood.example,(358) 394-5861,100 Main St,Irving,FL,51104,US,500000.0000,Active,2019-09-07
+C0024,Cedar Construction,84-8999183,ap@cedar.example,(714) 743-3579,100 Main St,Charlotte,TX,18981,US,25000.0000,Active,2021-01-31
+C0025,Harbor Holdings,61-3011363,ap@harbor.example,(783) 452-1651,100 Main St,Dallas,AZ,51467,US,250000.0000,Active,2024-11-11
+C0026,Riverstone Holdings,95-6271130,ap@riverstone.example,(444) 471-7484,100 Main St,Phoenix,NY,19508,US,250000.0000,Active,2022-07-19
+C0027,Summit Group,89-2677407,ap@summit.example,(275) 750-4492,100 Main St,Phoenix,NC,19016,US,50000.0000,Active,2022-11-30
+C0028,Pinnacle Services,46-3646552,ap@pinnacle.example,(648) 756-5956,100 Main St,Charlotte,AZ,96951,US,25000.0000,Active,2022-05-11
+C0029,Vertex Engineering,43-2936571,ap@vertex.example,(309) 960-3546,100 Main St,Phoenix,IL,54942,US,500000.0000,Active,2021-05-12
+C0030,Northwind Manufacturing,74-9196204,ap@northwind.example,(457) 252-2512,100 Main St,Phoenix,GA,53719,US,25000.0000,Active,2019-01-15
+C0031,Ironwood Manufacturing,30-8412769,ap@ironwood.example,(764) 922-8007,100 Main St,Irving,NC,29536,US,25000.0000,Active,2019-11-05
+C0032,Cedar Services,84-3484601,ap@cedar.example,(640) 330-1685,100 Main St,Seattle,IL,37535,US,25000.0000,Active,2023-01-05
+C0033,Pinnacle Logistics,55-7817881,ap@pinnacle.example,(835) 967-3532,100 Main St,Austin,FL,13248,US,50000.0000,Active,2023-08-16
+C0034,Blue Ridge Services,62-5163555,ap@blue.example,(473) 363-2771,100 Main St,Irving,GA,36158,US,250000.0000,Active,2021-06-30
+C0035,Oakwood Services,49-4818418,ap@oakwood.example,(428) 224-4164,100 Main St,Seattle,GA,46585,US,100000.0000,Active,2019-10-12
+C0036,Granite Industries,61-9996207,ap@granite.example,(539) 228-2889,100 Main St,Austin,IL,15014,US,500000.0000,Active,2021-12-23
+C0037,Vertex Partners,54-6262632,ap@vertex.example,(646) 820-9379,100 Main St,Atlanta,CA,43386,US,500000.0000,Active,2021-02-17
+C0038,Cedar Partners,10-9722815,ap@cedar.example,(751) 903-4228,100 Main St,Atlanta,WA,91678,US,25000.0000,Active,2022-09-14
+C0039,Meridian Logistics,48-9508103,ap@meridian.example,(516) 882-7691,100 Main St,Atlanta,WA,35144,US,100000.0000,Active,2020-06-05
+C0040,Everest Partners,96-3919694,ap@everest.example,(830) 782-5930,100 Main St,Charlotte,GA,47606,US,25000.0000,Active,2022-05-29
+C0041,Vertex Partners,45-8606962,ap@vertex.example,(850) 573-3664,100 Main St,Seattle,WA,75061,US,50000.0000,Active,2021-05-10
+C0043,Lakeside Partners,61-2223334,ap@lakeside.example,214-555-0199,9 Oak Ave,Dallas,TX,75201,US,100000.0000,Active,2022-08-12
+C0044,Broken Data LLC,70-9998887,,n/a,1 Bad Rd,Austin,TX,78701,US,0.0000,Active,2024-03-19

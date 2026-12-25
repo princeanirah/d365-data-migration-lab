@@ -1,0 +1,4 @@
+pyodbc
+msal
+requests
+openpyxl

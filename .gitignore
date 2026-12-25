@@ -1,0 +1,5 @@
+__pycache__/
+*.xlsx
+project_id_map.json
+.env
+.venv/

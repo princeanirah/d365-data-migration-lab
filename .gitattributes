@@ -1,0 +1,5 @@
+# The staging load expects LF line endings, so keep them on every machine
+*.csv text eol=lf
+*.py  text eol=lf
+*.md  text eol=lf
+*.sql text eol=lf

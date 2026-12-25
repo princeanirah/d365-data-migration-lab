@@ -1,0 +1,32 @@
+ProjectID,ProjectName,CustomerID,ProjectManager,StartDate,EndDate,Budget,BillingType,Status
+P00018,Trellis Rollout 18,C0002,Jennifer Miller,2021-02-11,2022-01-25,120000.0000,Time & Materials,Active
+P00005,Pinnacle Rollout 5,C0007,Wei Davis,2021-12-27,2023-01-17,750000.0000,Fixed Price,Active
+P00006,Oakwood Rollout 6,C0008,Priya Jones,2023-08-10,2024-08-15,750000.0000,Milestone,Closed
+P00003,Everest Rollout 3,C0010,James Johnson,2022-05-17,2023-02-14,750000.0000,Time & Materials,On Hold
+P00024,Oakwood Rollout 24,C0010,Wei Garcia,2023-12-05,2024-12-02,250000.0000,Milestone,On Hold
+P00016,Harbor Rollout 16,C0014,Priya Hernandez,2022-11-23,2023-07-05,250000.0000,Fixed Price,Closed
+P00010,Oakwood Rollout 10,C0015,Ahmed Jones,2022-03-15,2022-05-16,480000.0000,Fixed Price,Closed
+P00013,Blue Ridge Rollout 13,C0015,Michael Nguyen,2023-09-22,2023-11-05,480000.0000,Fixed Price,On Hold
+P00033,Legacy Format Job,C0015,Linda Miller,2022-03-15,2022-11-30,,Time & Materials,Active
+P00008,Harbor Rollout 8,C0016,Michael Haddad,2023-09-20,2024-09-04,120000.0000,Fixed Price,On Hold
+P00009,Ironwood Rollout 9,C0019,Jennifer Rodriguez,2022-11-19,2023-05-31,750000.0000,Time & Materials,Active
+P00022,Harbor Rollout 22,C0020,Kenji Brown,2021-03-26,2021-10-19,750000.0000,Fixed Price,Closed
+P00030,Meridian Rollout 30,C0020,Olga Lopez,2023-08-28,2024-07-06,750000.0000,Fixed Price,On Hold
+P00001,Duplicate Key Project,C0021,Linda Larsson,2023-02-01,2023-08-01,75000.0000,Fixed Price,Active
+P00011,Silverline Rollout 11,C0027,Maria Miller,2023-05-11,2023-12-26,750000.0000,Milestone,Active
+P00025,Pinnacle Rollout 25,C0028,Olga Rodriguez,2022-10-23,2023-03-27,50000.0000,Fixed Price,On Hold
+P00014,Harbor Rollout 14,C0030,Robert Tanaka,2023-12-30,2024-02-11,480000.0000,Milestone,Active
+P00026,Blue Ridge Rollout 26,C0030,Olga Tanaka,2023-02-16,2023-09-06,50000.0000,Fixed Price,Closed
+P00012,Trellis Rollout 12,C0031,James Lopez,2022-09-04,2023-04-21,480000.0000,Milestone,Active
+P00017,Cedar Rollout 17,C0031,James Larsson,2021-04-17,2021-11-12,120000.0000,Milestone,Active
+P00027,Summit Rollout 27,C0032,John Lopez,2022-06-14,2023-01-04,250000.0000,Milestone,Closed
+P00002,Northwind Rollout 2,C0033,Kenji Hernandez,2021-07-11,2021-12-08,1200000.0000,Fixed Price,Active
+P00023,Oakwood Rollout 23,C0033,William Smith,2023-05-11,2024-02-15,50000.0000,Fixed Price,Closed
+P00028,Trellis Rollout 28,C0034,John Williams,2022-05-10,2023-06-12,480000.0000,Fixed Price,Active
+P00021,Vertex Rollout 21,C0037,Ahmed Okafor,2022-02-11,2022-04-20,750000.0000,Milestone,Active
+P00020,Cobalt Rollout 20,C0039,Kenji Brown,2021-12-02,2022-06-09,50000.0000,Milestone,Active
+P00007,Riverstone Rollout 7,C0040,Fatima Nguyen,2023-07-03,2023-10-22,1200000.0000,Fixed Price,On Hold
+P00004,Summit Rollout 4,C0041,Olga Miller,2023-02-26,2023-12-06,480000.0000,Time & Materials,Active
+P00015,Meridian Rollout 15,C0043,Wei Jones,2023-08-04,2023-12-05,50000.0000,Fixed Price,On Hold
+P00029,Pinnacle Rollout 29,C0043,Carlos Patel,2021-02-05,2021-04-23,250000.0000,Time & Materials,On Hold
+P00019,Blue Ridge Rollout 19,C0044,Linda Ivanov,2022-03-23,2022-12-16,1200000.0000,Fixed Price,Closed

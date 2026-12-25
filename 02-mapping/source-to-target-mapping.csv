@@ -1,0 +1,28 @@
+SourceEntity,SourceField,SourceType,Required,TargetApp,TargetEntity_Dataverse,TargetField_Dataverse,TargetEntity_FO,TargetField_FO,TransformationRule,DefaultValue,DQ_Ref,Notes
+Customers,CustomerID,text,Y,Both,Account,msdyn_externalaccountid,CustCustomerV3,CustomerAccount,Trim; keep as external key,,,Legacy key; used to resolve the project lookup and to reconcile
+Customers,CustomerName,text,Y,Both,Account,name,CustCustomerV3,OrganizationName,Trim,,DQ-002; DQ-003,Blank names rejected
+Customers,TaxID,text,N,Both,Account,,CustCustomerV3,VATNum,Trim; dedupe on this,,DQ-001,Used to merge duplicates; not loaded
+Customers,Email,text,N,Both,Account,emailaddress1,CustCustomerV3,Email,Lowercase; null if the shape is invalid,,DQ-004,Invalid values set to null
+Customers,Phone,text,N,Both,Account,telephone1,CustCustomerV3,Phone,Trim,,,
+Customers,AddressLine1,text,N,Both,Account,address1_line1,LogisticsPostalAddress,Street,Trim,,,Address is a related entity in F&O
+Customers,City,text,N,Both,Account,address1_city,LogisticsPostalAddress,City,Trim; proper-case,,,
+Customers,State,text,N,Both,Account,address1_stateorprovince,LogisticsPostalAddress,State,Uppercase; validate against state list,,DQ-003; DQ-006,
+Customers,PostalCode,text,N,Both,Account,address1_postalcode,LogisticsPostalAddress,ZipCode,Trim,,,
+Customers,Country,text,N,Both,Account,address1_country,LogisticsPostalAddress,CountryRegionId,Map 'USA'->'US',US,,ISO code in target
+Customers,CreditLimit,money,N,Both,Account,creditlimit,CustCustomerV3,CreditMax,Cast to money; negative set to 0,0,DQ-005,
+Customers,Status,choice,N,Both,Account,statecode,CustCustomerV3,Blocked,Map Active->0 Active / Inactive->1 Inactive,Active,DQ-003,Normalize casing first; not loaded in this run
+Projects,ProjectID,text,Y,CE,msdyn_project,,,,Trim; enforce unique,,DQ-011,Not stored in the target; the loader writes a ProjectID to GUID map
+Projects,ProjectName,text,Y,CE,msdyn_project,msdyn_subject,,,Trim,,,Loaded
+Projects,CustomerID,text,Y,CE,msdyn_project,msdyn_customer(lookup),,,Resolve to Account GUID; orphan rejected,,DQ-008,"Loaded; resolved by legacy CustomerID, never by name"
+Projects,ProjectManager,text,N,CE,msdyn_project,msdyn_projectmanager(lookup),,,Resolve to Bookable Resource / User,,,Mapped only; needs resource records first
+Projects,StartDate,date,N,CE,msdyn_project,msdyn_scheduledstart,,,Parse to date; fix bad formats,,DQ-016,Mapped only
+Projects,EndDate,date,N,CE,msdyn_project,msdyn_scheduledend,,,Parse; End before Start rejected,,DQ-009; DQ-016,Mapped only
+Projects,Budget,money,N,CE,msdyn_project,msdyn_budget(custom),,,Cast; null allowed,,DQ-010,Mapped only
+Projects,BillingType,choice,N,CE,msdyn_project,msdyn_billingmethod,,,Map T&M/Fixed/Milestone to option set,,,Mapped only; option set values to be defined
+Projects,Status,choice,N,CE,msdyn_project,statecode/statuscode,,,Map to project stage,,,Mapped only
+ProjectTasks,TaskID,text,Y,CE,msdyn_projecttask,msdyn_subject(ext key),,,Trim,,,Not loaded; confirm the target field name before loading
+ProjectTasks,ProjectID,text,Y,CE,msdyn_projecttask,msdyn_project(lookup),,,Resolve; orphan rejected,,DQ-012,Not loaded; confirm the target field name before loading
+ProjectTasks,PlannedHours,decimal,N,CE,msdyn_projecttask,msdyn_effort,,,Cast; negative rejected,,DQ-013,Not loaded; confirm the target field name before loading
+TimeEntries,EntryID,text,Y,CE,msdyn_timeentry,msdyn_externalid,,,Trim,,,Not loaded; confirm the target field name before loading
+TimeEntries,Billable,choice,N,CE,msdyn_timeentry,msdyn_type,,,Normalize Y/Yes/1 -> Billable; N -> NonBillable,,DQ-014,Not loaded; confirm the target field name before loading
+TimeEntries,BillRate,money,N,CE,msdyn_timeentry,msdyn_price(custom),,,Cast; zero on a billable entry rejected,,DQ-015,Not loaded; confirm the target field name before loading
